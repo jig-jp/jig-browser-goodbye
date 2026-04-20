@@ -437,6 +437,10 @@ a:hover {
   .timeline-item {
     padding-left: 2rem;
   }
+
+  .timeline-item::before {
+    left: -2.75rem;
+  }
 }
 
 /* ===== Print ===== */
